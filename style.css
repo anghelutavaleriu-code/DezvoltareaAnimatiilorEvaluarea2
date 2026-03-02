@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+    background: linear-gradient(to bottom, #000428, #004e92);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px yellow; }
+    to { text-shadow: 0 0 25px orange; }
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+canvas {
+    border: 3px solid white;
+    background: black;
+    filter: brightness(1.1) contrast(1.2);
+    transition: transform 0.3s;
+}
+
+canvas:hover {
+    transform: scale(1.03) rotate(1deg);
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: orange;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: yellow;
+    transform: scale(1.1);
+}
